@@ -4,3 +4,4 @@
 * [Automotive Software](https://github.com/icaropires/pibic_wiki/wiki/slides/Automotive%20Software.pdf)
 ## Anotações sobre os artigos
 * [[Automotive Software]]
+* [[Automotive Software Architectures - Capitulo 1]]

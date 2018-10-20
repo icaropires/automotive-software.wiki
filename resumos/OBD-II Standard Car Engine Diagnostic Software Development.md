@@ -27,6 +27,7 @@
 	* o PID identifica o que vai ser solicitado a ECU
 	* o PID é enviado e então é retornado o que foi pedido
 	* existem 9 modos de operação da ECU, cada um referente a alguma coisa
+		(Em alguns lugares dizem ser 10 modos e na verdade a partir de 2002 são chamados de serviços de diagnóstico)
 		* Mode 1: give current real-time engine data.
 		* Mode 2: give fault information detected on the engine.
 		* Mode 3: DTCs that ECU currently stores.
